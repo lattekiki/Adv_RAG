@@ -3,7 +3,7 @@
 # It is designed to be imported by a Streamlit application (e.g., app.py).
 
 import pandas as pd
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as pt
 import seaborn as sns
 import os
 import io
